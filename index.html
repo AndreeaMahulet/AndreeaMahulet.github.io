@@ -1,127 +1,178 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Andreea's CV</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<body>
+  <body>
+    <div class="theme" style="margin-top: 15px">
+        <button onclick="toggleTheme()" id="themeButton">Dark Mode</button>
+      </div>
     <div class="cv">
-        <header style="background-color: #203b55; color: white; padding: 25px; border-radius: 6px;">
-            <h1 style="color: white; font-size: 32px;">My Personal CV</h1>
-        </header>
-        <div id="motto">
-    
-</div>
-        <section>
-            <h2>Professional Summary</h2>
-            <p>
-                QA Engineer with experience in manual and automation testing
-                of web and desktop applications. Skilled in test planning,
-                test execution, defect management and API testing.
-                Experienced in Agile/Scrum environments and collaboration
-                with cross-functional teams.
-            </p>
-        </section>
-        <section>
-            <h2>Responsibilities & Achievements</h2>
-            <ul>
-                <li>Performed manual testing of web and desktop applications.</li>
-                <li>Designed and executed test cases based on business and functional requirements.</li>
-                <li>Executed functional, smoke, sanity, regression, integration, system, negative and API testing.</li>
-                <li>Created and maintained test plans, test cases, defect reports and user guides.</li>
-                <li>Identified and reported bugs with clear reproduction steps.</li>
-                <li>Reviewed user stories, clarified requirements and participated in design and brainstorming sessions.
-                </li>
-                <li>Managed sprint testing activities, including test planning, task distribution, estimations and team
-                    support.</li>
-                <li>Provided formal testing sign-off at the end of each sprint.</li>
-                <li>Collaborated with automation testers by providing scenarios based on business priorities.</li>
-                <li>Automated common user workflows, including registration, login, product filtering, adding products
-                    to cart and checkout.</li>
-                <li>Validated UI elements, functional flows and data integrity through automated browser testing.</li>
-                <li>Worked with cross-functional teams during system testing and helped organize User Acceptance Testing
-                    (UAT) sessions.</li>
-                <li>Actively participated in Scrum ceremonies, including sprint planning, daily stand-ups and
-                    retrospectives.</li>
-            </ul>
-        </section>
+      <header
+        style="
+          background-color: #203b55;
+          color: white;
+          padding: 25px;
+          border-radius: 6px;
+        ">
+        <h1 style="color: white; font-size: 32px">My Personal CV</h1>
+      </header>
+      
+      <section>
+        <h2>Professional Summary</h2>
+        <p>
+          QA Engineer with experience in manual and automation testing of web
+          and desktop applications. Skilled in test planning, test execution,
+          defect management and API testing. Experienced in Agile/Scrum
+          environments and collaboration with cross-functional teams.
+        </p>
+      </section>
+      <section>
+        <h2>Responsibilities & Achievements</h2>
+        <ul>
+          <li>Performed manual testing of web and desktop applications.</li>
+          <li>
+            Designed and executed test cases based on business and functional
+            requirements.
+          </li>
+          <li>
+            Executed functional, smoke, sanity, regression, integration, system,
+            negative and API testing.
+          </li>
+          <li>
+            Created and maintained test plans, test cases, defect reports and
+            user guides.
+          </li>
+          <li>Identified and reported bugs with clear reproduction steps.</li>
+          <li>
+            Reviewed user stories, clarified requirements and participated in
+            design and brainstorming sessions.
+          </li>
+          <li>
+            Managed sprint testing activities, including test planning, task
+            distribution, estimations and team support.
+          </li>
+          <li>Provided formal testing sign-off at the end of each sprint.</li>
+          <li>
+            Collaborated with automation testers by providing scenarios based on
+            business priorities.
+          </li>
+          <li>
+            Automated common user workflows, including registration, login,
+            product filtering, adding products to cart and checkout.
+          </li>
+          <li>
+            Validated UI elements, functional flows and data integrity through
+            automated browser testing.
+          </li>
+          <li>
+            Worked with cross-functional teams during system testing and helped
+            organize User Acceptance Testing (UAT) sessions.
+          </li>
+          <li>
+            Actively participated in Scrum ceremonies, including sprint
+            planning, daily stand-ups and retrospectives.
+          </li>
+        </ul>
+      </section>
 
-        <section>
-            <h2>Technical Skills</h2>
+      <section>
+        <h2>Technical Skills</h2>
 
-            <div class="category">
-                <strong>Programming Languages & Automation</strong>
-                <div class="skills">
-                    <span class="skill">Java</span>
-                    <span class="skill">Playwright</span>
-                    <span class="skill">Selenium</span>
+        <div class="category">
+          <strong>Programming Languages & Automation</strong>
+          <div class="skills">
+            <span class="skill">Java</span>
+            <span class="skill">Playwright</span>
+            <span class="skill">Selenium</span>
+          </div>
+        </div>
 
-                </div>
-            </div>
+        <div class="category">
+          <strong>Testing</strong>
+          <div class="skills">
+            <span class="skill">Manual Testing</span>
+            <span class="skill">Automation Testing</span>
+            <span class="skill">Functional Testing</span>
+            <span class="skill">Regression Testing</span>
+            <span class="skill">Smoke Testing</span>
+            <span class="skill">Sanity Testing</span>
+            <span class="skill">Integration Testing</span>
+            <span class="skill">System Testing</span>
+            <span class="skill">Negative Testing</span>
+            <span class="skill">API Testing</span>
+            <span class="skill">UAT</span>
+          </div>
+        </div>
 
-            <div class="category">
-                <strong>Testing</strong>
-                <div class="skills">
-                    <span class="skill">Manual Testing</span>
-                    <span class="skill">Automation Testing</span>
-                    <span class="skill">Functional Testing</span>
-                    <span class="skill">Regression Testing</span>
-                    <span class="skill">Smoke Testing</span>
-                    <span class="skill">Sanity Testing</span>
-                    <span class="skill">Integration Testing</span>
-                    <span class="skill">System Testing</span>
-                    <span class="skill">Negative Testing</span>
-                    <span class="skill">API Testing</span>
-                    <span class="skill">UAT</span>
-                </div>
-            </div>
+        <div class="category">
+          <strong>Databases & Tools</strong>
+          <div class="skills">
+            <span class="skill">SQL</span>
+            <span class="skill">SQL Server Management Studio</span>
+            <span class="skill">Azure Storage Explorer</span>
+          </div>
+        </div>
 
-            <div class="category">
-                <strong>Databases & Tools</strong>
-                <div class="skills">
-                    <span class="skill">SQL</span>
-                    <span class="skill">SQL Server Management Studio</span>
-                    <span class="skill">Azure Storage Explorer</span>
-                </div>
-            </div>
+        <div class="category">
+          <strong>API Testing Tools</strong>
+          <div class="skills">
+            <span class="skill">Postman</span>
+            <span class="skill">Azure API Management</span>
+          </div>
+        </div>
 
-            <div class="category">
-                <strong>API Testing Tools</strong>
-                <div class="skills">
-                    <span class="skill">Postman</span>
-                    <span class="skill">Azure API Management</span>
-                </div>
-            </div>
+        <div class="category">
+          <strong>Methodologies</strong>
+          <div class="skills">
+            <span class="skill">Agile</span>
+            <span class="skill">Scrum</span>
+            <span class="skill">Sprint Planning</span>
+            <span class="skill">Test Management</span>
+          </div>
+        </div>
+      </section>
 
-            <div class="category">
-                <strong>Methodologies</strong>
-                <div class="skills">
-                    <span class="skill">Agile</span>
-                    <span class="skill">Scrum</span>
-                    <span class="skill">Sprint Planning</span>
-                    <span class="skill">Test Management</span>
-                </div>
-            </div>
+      <section>
+        <div class="category">
+          <strong>Links</strong>
+          <div class="skills">
+            <a
+              href="https://www.linkedin.com/in/andreea-m%C4%83hule%C8%9B-b6abb31b6?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+              style="background-color: rgba(27, 3, 3, 0.004)"
+              >Linkedin</a
+            >
+          </div>
+        </div>
+      </section>
+      <section>
+        <h2>Education</h2>
 
-        </section>
-        
-        <section>
-            <div class="category">
-                <strong>Links</strong>
-                <div class="skills">
-                    <a href="https://www.linkedin.com/in/andreea-m%C4%83hule%C8%9B-b6abb31b6?utm_source=share_via&utm_content=profile&utm_medium=member_ios" style="background-color: rgba(27, 3, 3, 0.004);">Linkedin</a>
-                </div>
-            </div>
-        </section>
+        <div class="experience-item">
+          <h3>Bachelor's Degree – Business Information Systems</h3>
+          <p class="company">Babeș-Bolyai University, Cluj-Napoca</p>
+          <p class="date">2021</p>
+        </div>
+
+        <div class="experience-item">
+          <h3>Master's Degree – E-Business</h3>
+          <p class="company">Babeș-Bolyai University, Cluj-Napoca</p>
+          <p class="date">2023</p>
+        </div>
+      </section>
+      <section>
+        <h2>Languages</h2>
+        <ul>
+          <li>English - Advanced</li>
+          <li>Romanian - Native</li>
+        </ul>
+      </section>
     </div>
 
-<script src="index.js" type="text/javascript">
-
-</script>
-</body>
-
+    <script src="index.js" type="text/javascript"></script>
+  </body>
 </html>

@@ -27,6 +27,15 @@ h2 {
     padding-bottom: 6px;
     margin: 25px 0 12px;
 }
+h3 {
+    font-size: 15px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #d5dde5;
+    padding-bottom: 6px;
+    margin: 25px 0 12px;
+    margin-bottom: 7px;
+
+}
 p, li {
     font-size: 14px;
     color: #444;
@@ -75,30 +84,42 @@ li {
     font-size: 14px;
 }
 
-
-#top-menu-bar {
-    text-align: center;
-    background-color: #334455;
-    color: #fff;
+button {
+    background-color: #2471a3;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    margin-right: 8px;
+    border-radius: 4px;
 }
 
-#top-menu-bar li {
-    display: inline;
-    margin: 0;
-    padding: 0;
+button:hover {
+    background-color: #154360;
+    transform: translateY(-2px);
+}
+.theme{
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+}
+.dark-mode {
+    background-color: #1e1e1e;
+    color: white;
 }
 
-#top-menu-bar a {
-    text-decoration: none;
-    padding: 0 15px 0 15px;
-    color: #fff;
+.dark-mode .cv, 
+.dark-mode .theme {
+    background-color: #2d2d2d;
+    color: white;
 }
 
-#top-menu-bar a:visited {
-    color: #fff;
-}
-
-#top-menu-bar a:hover {
-    color: #334455;
-    background: #fff;
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode p,
+.dark-mode li,
+.dark-mode strong
+ {
+    color: #eeeeee;
 }
